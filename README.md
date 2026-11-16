@@ -9,6 +9,7 @@
 [![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL%2016%20%2B%20pgvector-336791?style=for-the-badge&logo=postgresql)](https://www.postgresql.org/)
 [![Redis](https://img.shields.io/badge/Cache-Redis%207-DC382D?style=for-the-badge&logo=redis)](https://redis.io/)
 [![Docker](https://img.shields.io/badge/Containers-Docker%20Compose-2496ED?style=for-the-badge&logo=docker)](https://www.docker.com/)
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/RK-SkillForge)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](./LICENSE)
 
 **A high-performance, hybrid video streaming and EdTech platform built for engineering students, creators, and educators.**
@@ -181,26 +182,28 @@ We welcome contributions from engineers, educators, and open-source enthusiasts!
 
 **Help us make education accessible to everyone!**
 
-R.K. SkillForge is dedicated to bridging the gap between learning and real-world success. Your support helps us maintain our platform, cover infrastructure costs, develop learning resources, and provide free educational opportunities to learners.
+R.K. SkillForge is dedicated to bridging the gap between learning and real-world success. Your support helps us maintain our platform, cover infrastructure and hosting costs, develop high-quality learning resources, and provide free educational opportunities to learners worldwide.
 
-### 💖 How to Support Us
-1. Visit our website: [**R.K. SkillForge**](https://rkskillforge.com/)
-2. Click the **"Support Us"** button in the navigation bar.
-3. Choose your contribution amount — **₹49, ₹99, ₹199, ₹499, ₹999, ₹1,999**, or enter a custom amount.
-4. Complete your payment using the available Razorpay payment options.
+### 💖 How to Support Us via GitHub Sponsors
+You can now support us directly through **GitHub Sponsors**:
 
-Every contribution, big or small, helps us continue our mission of making learning more accessible.
+1. Click the **[Sponsor](https://github.com/sponsors/RK-SkillForge)** button at the top of this repository, or visit:  
+   👉 [**github.com/sponsors/RK-SkillForge**](https://github.com/sponsors/RK-SkillForge)
+2. Choose a monthly sponsorship tier or make a one-time contribution.
+3. Complete your sponsorship securely using GitHub.
+
+Every contribution, big or small, directly fuels our mission of making open learning accessible to everyone.
 
 ### 🚀 Your Support Makes a Difference
-* 📚 **Helps us create free learning resources and courses.**
-* 💻 **Supports website hosting, infrastructure, and development.**
-* 🎯 **Helps learners develop practical skills and prepare for career opportunities.**
-* 🌱 **Supports the growth of an open, learning-focused community.**
+* 📚 **Free Learning Resources:** Helps us build and maintain free courses, guides, and tutorials.
+* 💻 **Infrastructure & Development:** Covers video transcoding compute, database hosting, and CDN costs.
+* 🎯 **Career Empowerment:** Empowers Tier-2 & Tier-3 students with practical skills and career preparation.
+* 🌱 **Open Source Community:** Supports maintaining an open, inclusive, and learning-focused ecosystem.
 
-### ❤️ Ready to support our mission?
-👉 [**Support R.K. SkillForge**](https://rkskillforge.com/)
+### ❤️ Ready to sponsor our work?
+👉 [**Sponsor @RK-SkillForge on GitHub**](https://github.com/sponsors/RK-SkillForge)
 
-*Thank you for being part of our journey!*
+*Thank you for supporting open education and being part of our journey!*
 
 ---
 
