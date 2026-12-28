@@ -1,23 +1,24 @@
 # 🛠️ RKSkillTube — Complete Sequential Installation & Full-Stack Setup Guide
 
-> **Project Architecture:** Next.js 14+ (TypeScript Frontend) + FastAPI (Python Backend) + PostgreSQL 16 (with pgvector) + Redis 7 + Celery + FFmpeg + Cloudflare R2 / AWS S3 + Docker.  
+> **Project Architecture:** Next.js 14+ (TypeScript Frontend) + FastAPI (Python Backend) + PostgreSQL 16 (with pgvector) + Redis 7 + Celery + FFmpeg + Cloudflare R2 / AWS S3 + Docker.
 > **Platform Support:** Fully documented for **Windows (PowerShell)**, **macOS**, and **Linux**.
 
 ---
 
 ## 📋 Table of Contents
-1. [Prerequisites & System Toolstack](#1-prerequisites--system-toolstack)
-2. [Step 1: Clone Repository & Workspace Layout](#step-1-clone-repository--workspace-layout)
+
+1. [Prerequisites &amp; System Toolstack](#1-prerequisites--system-toolstack)
+2. [Step 1: Clone Repository &amp; Workspace Layout](#step-1-clone-repository--workspace-layout)
 3. [Step 2: Backing Infrastructure Setup via Docker Compose](#step-2-backing-infrastructure-setup-via-docker-compose)
-4. [Step 3: Backend Setup (Python, FastAPI & Celery)](#step-3-backend-setup-python-fastapi--celery)
+4. [Step 3: Backend Setup (Python, FastAPI &amp; Celery)](#step-3-backend-setup-python-fastapi--celery)
 5. [Step 4: Frontend Setup (Next.js 14+ with TypeScript)](#step-4-frontend-setup-nextjs-14-with-typescript)
 6. [Step 5: Media Processing Setup (FFmpeg)](#step-5-media-processing-setup-ffmpeg)
-7. [Step 6: Full-Stack Connectivity & CORS Verification](#step-6-full-stack-connectivity--cors-verification)
-8. [Step 7: Framework & Package Lifecycle Management (Uninstall, Reset, Re-add)](#step-7-framework--package-lifecycle-management)
+7. [Step 6: Full-Stack Connectivity &amp; CORS Verification](#step-6-full-stack-connectivity--cors-verification)
+8. [Step 7: Framework &amp; Package Lifecycle Management (Uninstall, Reset, Re-add)](#step-7-framework--package-lifecycle-management)
 9. [Step 8: Running the Full Development Environment (4 Terminals)](#step-8-running-the-full-development-environment)
-10. [Step 9: Verification Checklist & Health Endpoints](#step-9-verification-checklist--health-endpoints)
+10. [Step 9: Verification Checklist &amp; Health Endpoints](#step-9-verification-checklist--health-endpoints)
 11. [Step 10: Troubleshooting Common Issues](#step-10-troubleshooting-common-issues)
-12. [Step 11: Top Learning Resources & Official Guides](#step-11-top-learning-resources--official-guides)
+12. [Step 11: Top Learning Resources &amp; Official Guides](#step-11-top-learning-resources--official-guides)
 
 ---
 
@@ -25,16 +26,17 @@
 
 Install the required foundational runtimes on your operating system before setting up code:
 
-| Tool | Recommended Version | Purpose | Installation Command |
-| :--- | :--- | :--- | :--- |
-| **Node.js** | v20.x or v22.x LTS | Next.js frontend runtime & package manager | `winget install OpenJS.NodeJS.LTS` *(Win)* <br> `brew install node` *(Mac)* |
-| **Python** | 3.11.x or 3.12.x | FastAPI backend & Celery worker runtime | `winget install Python.Python.3.11` *(Win)* <br> `brew install python@3.11` *(Mac)* |
-| **Docker Desktop** | Latest (v26+) | Runs PostgreSQL, Redis, and local services in isolated containers | `winget install Docker.DockerDesktop` *(Win)* <br> `brew install --cask docker` *(Mac)* |
-| **FFmpeg** | 6.0+ | Video transcoding to HLS (`.m3u8`) and thumbnail generation | `winget install Gyan.FFmpeg` *(Win)* <br> `brew install ffmpeg` *(Mac)* |
-| **Git** | Latest | Version control and repository management | `winget install Git.Git` *(Win)* <br> `brew install git` *(Mac)* |
+| Tool                     | Recommended Version | Purpose                                                           | Installation Command                                                                        |
+| :----------------------- | :------------------ | :---------------------------------------------------------------- | :------------------------------------------------------------------------------------------ |
+| **Node.js**        | v20.x or v22.x LTS  | Next.js frontend runtime & package manager                        | `winget install OpenJS.NodeJS.LTS` *(Win)*  `brew install node` *(Mac)*             |
+| **Python**         | 3.11.x or 3.12.x    | FastAPI backend & Celery worker runtime                           | `winget install Python.Python.3.11` *(Win)*  `brew install python@3.11` *(Mac)*     |
+| **Docker Desktop** | Latest (v26+)       | Runs PostgreSQL, Redis, and local services in isolated containers | `winget install Docker.DockerDesktop` *(Win)*  `brew install --cask docker` *(Mac)* |
+| **FFmpeg**         | 6.0+                | Video transcoding to HLS (`.m3u8`) and thumbnail generation     | `winget install Gyan.FFmpeg` *(Win)*  `brew install ffmpeg` *(Mac)*                 |
+| **Git**            | Latest              | Version control and repository management                         | `winget install Git.Git` *(Win)*  `brew install git` *(Mac)*                        |
 
 > [!TIP]
 > **Windows Users:** After installing tools, close and reopen your PowerShell window to refresh environment `$PATH` variables. Verify all installations:
+>
 > ```powershell
 > node -v
 > python --version
@@ -56,6 +58,7 @@ cd RKSkillTube
 ```
 
 Your root workspace contains:
+
 * `frontend/` — Next.js 14+ App Router with TypeScript.
 * `backend/` — Python FastAPI core application and Celery workers.
 * `infrastructure/` — Dockerfiles, Nginx configurations, and cloud templates.
@@ -68,6 +71,7 @@ Your root workspace contains:
 Instead of manually installing PostgreSQL and Redis onto your host machine, run them inside containerized environments:
 
 ### 2.1 Verify or Create `docker-compose.yml` in Root:
+
 ```yaml
 version: '3.8'
 
@@ -125,10 +129,13 @@ volumes:
 ```
 
 ### 2.2 Start Containers:
+
 ```powershell
 docker compose up -d
 ```
+
 Verify status:
+
 ```powershell
 docker compose ps
 ```
@@ -138,17 +145,21 @@ docker compose ps
 ## Step 3: Backend Setup (Python, FastAPI & Celery)
 
 ### 3.1 Create and Activate Virtual Environment
+
 Navigate to `backend/`:
+
 ```powershell
 cd backend
 python -m venv .venv
 ```
 
 **Activate the virtual environment:**
+
 - **Windows (PowerShell):**
   ```powershell
   .\.venv\Scripts\Activate.ps1
   ```
+
   *(If execution is disabled, run `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` first).*
 - **Linux / macOS:**
   ```bash
@@ -156,12 +167,15 @@ python -m venv .venv
   ```
 
 ### 3.2 Install Backend Dependencies
+
 Upgrade pip and install requirements:
+
 ```powershell
 python -m pip install --upgrade pip
 ```
 
 Ensure `backend/requirements.txt` contains:
+
 ```txt
 # Core Framework & Server
 fastapi==0.111.1
@@ -212,12 +226,15 @@ pytest-asyncio==0.23.7
 ```
 
 Install:
+
 ```powershell
 pip install -r requirements.txt
 ```
 
 ### 3.3 Configure Backend Environment (`backend/.env`)
+
 Create `backend/.env`:
+
 ```env
 ENVIRONMENT=development
 PORT=8000
@@ -262,11 +279,15 @@ FRONTEND_URL=http://localhost:3000
 Next.js provides **first-class, built-in, out-of-the-box support for TypeScript**.
 
 ### 4.1 Initialize Frontend (If Starting Fresh)
+
 From your repository root:
+
 ```powershell
 npx create-next-app@latest frontend
 ```
+
 When prompted by the wizard, choose:
+
 ```text
 ✔ Would you like to use TypeScript? … Yes       <-- First-class TypeScript
 ✔ Would you like to use ESLint? … Yes
@@ -278,12 +299,15 @@ When prompted by the wizard, choose:
 ```
 
 Or navigate to your existing directory:
+
 ```powershell
 cd frontend
 ```
 
 ### 4.2 Install Essential Frontend Packages
+
 Install the video player, icons, state management, and utilities:
+
 ```powershell
 # Video streaming player and icons
 npm install hls.js lucide-react
@@ -299,7 +323,9 @@ npm install -D @types/node @types/react @types/react-dom typescript
 ```
 
 ### 4.3 Configure Frontend Environment (`frontend/.env.local`)
-Create `frontend/.env.local`:
+
+Create `frontend/	`:
+
 ```env
 # Backend API Base URL
 NEXT_PUBLIC_API_URL=http://localhost:8000/api/v1
@@ -315,6 +341,7 @@ NEXT_PUBLIC_APP_URL=http://localhost:3000
 ```
 
 ### 4.4 Example Typed Component (`src/components/video/VideoCard.tsx`)
+
 ```tsx
 import React from 'react';
 
@@ -360,10 +387,12 @@ export const VideoCard: React.FC<VideoCardProps> = ({
 FFmpeg transcodes uploaded MP4/MOV videos into adaptive multi-bitrate HLS streams (`.m3u8` playlists and `.ts` video chunks) and extracts thumbnail previews.
 
 ### Installation by OS:
+
 * **Windows (PowerShell):**
   ```powershell
   winget install Gyan.FFmpeg
   ```
+
   *(Restart PowerShell after installation).*
 * **macOS:**
   ```bash
@@ -375,6 +404,7 @@ FFmpeg transcodes uploaded MP4/MOV videos into adaptive multi-bitrate HLS stream
   ```
 
 ### Verify:
+
 ```powershell
 ffmpeg -version
 ffprobe -version
@@ -387,6 +417,7 @@ ffprobe -version
 Next.js (running on port `3000`) and FastAPI (running on port `8000`) must communicate over HTTP with CORS enabled.
 
 ### 6.1 Enable CORS in FastAPI (`backend/app/main.py`):
+
 ```python
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
@@ -412,6 +443,7 @@ async def health_check():
 ```
 
 ### 6.2 Fetching from Next.js (`frontend/src/app/page.tsx`):
+
 ```tsx
 import React from 'react';
 
@@ -450,17 +482,22 @@ export default async function HomePage() {
 A clear guide on how to uninstall packages, reset broken dependencies, and re-add packages in both ecosystems.
 
 ### A. Frontend (Node.js & npm)
+
 * `package.json`: Your master list of dependencies.
 * `package-lock.json`: Exact snapshot of sub-dependencies.
 * `node_modules/`: The downloaded code.
 
 #### 1. Uninstall a single package:
+
 ```bash
 npm uninstall <package-name>
 # Example: npm uninstall bootstrap
 ```
+
 #### 2. Clean Reset (Safe Reinstall):
+
 If packages conflict or show strange errors, delete the downloaded copies and reinstall fresh from `package.json`:
+
 ```powershell
 # 1. Remove node_modules and lockfile
 # 2. Reinstall cleanly:
@@ -470,19 +507,25 @@ npm install
 ---
 
 ### B. Backend (Python & pip)
+
 * `.venv/`: The isolated virtual environment folder.
 * `requirements.txt`: The pinned list of packages.
 
 #### 1. Uninstall a single Python library:
+
 ```bash
 pip uninstall <package-name>
 # Example: pip uninstall fastapi
 ```
+
 #### 2. Save your current packages:
+
 ```bash
 pip freeze > requirements.txt
 ```
+
 #### 3. Clean Reset (Fresh Environment):
+
 ```powershell
 # 1. Deactivate current env
 deactivate
@@ -504,36 +547,44 @@ pip install -r requirements.txt
 To run the complete system locally, open **4 separate terminal windows**:
 
 ### Terminal 1: Infrastructure (Docker)
+
 ```powershell
 docker compose up -d
 ```
+
 * PostgreSQL: `localhost:5432`
 * Redis: `localhost:6379`
 * Flower: `http://localhost:5555`
 
 ### Terminal 2: FastAPI Backend Server
+
 ```powershell
 cd backend
 .\.venv\Scripts\Activate.ps1
 uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 ```
+
 * Interactive Swagger Docs: **`http://localhost:8000/docs`**
 * Alternative ReDoc: **`http://localhost:8000/redoc`**
 
 ### Terminal 3: Celery Video & Task Worker
+
 ```powershell
 cd backend
 .\.venv\Scripts\Activate.ps1
 celery -A app.celery_worker.celery_app worker --loglevel=info --pool=solo
 ```
+
 > [!NOTE]
 > On Windows, always include `--pool=solo` because Windows does not support POSIX `fork()`.
 
 ### Terminal 4: Next.js Frontend
+
 ```powershell
 cd frontend
 npm run dev
 ```
+
 * Web Application: **`http://localhost:3000`**
 
 ---
@@ -542,36 +593,41 @@ npm run dev
 
 After launching all four terminals, verify every layer:
 
-| Checkpoint | Target URL / Command | Expected Result |
-| :--- | :--- | :--- |
-| **Frontend UI** | `http://localhost:3000` | RKSkillTube home page loads with Next.js & TypeScript |
-| **API Health Check** | `http://localhost:8000/api/v1/health` | `{"status": "ok", "message": "FastAPI is running..."}` |
-| **Interactive API Docs** | `http://localhost:8000/docs` | Swagger UI listing all endpoints (Auth, Video, Course, AI) |
-| **PostgreSQL Database** | `docker exec -it rkskilltube-postgres psql -U rkuser -d rkskilltube_db -c "\dt"` | Shows tables created by Alembic migrations |
-| **Redis Cache** | `docker exec -it rkskilltube-redis redis-cli ping` | Returns `PONG` |
-| **Celery Worker Monitor** | `http://localhost:5555` | Flower UI showing active workers ready for video transcoding |
+| Checkpoint                      | Target URL / Command                                                               | Expected Result                                              |
+| :------------------------------ | :--------------------------------------------------------------------------------- | :----------------------------------------------------------- |
+| **Frontend UI**           | `http://localhost:3000`                                                          | RKSkillTube home page loads with Next.js & TypeScript        |
+| **API Health Check**      | `http://localhost:8000/api/v1/health`                                            | `{"status": "ok", "message": "FastAPI is running..."}`     |
+| **Interactive API Docs**  | `http://localhost:8000/docs`                                                     | Swagger UI listing all endpoints (Auth, Video, Course, AI)   |
+| **PostgreSQL Database**   | `docker exec -it rkskilltube-postgres psql -U rkuser -d rkskilltube_db -c "\dt"` | Shows tables created by Alembic migrations                   |
+| **Redis Cache**           | `docker exec -it rkskilltube-redis redis-cli ping`                               | Returns `PONG`                                             |
+| **Celery Worker Monitor** | `http://localhost:5555`                                                          | Flower UI showing active workers ready for video transcoding |
 
 ---
 
 ## Step 10: Troubleshooting Common Issues
 
 ### Issue 1: `Activate.ps1 cannot be loaded because running scripts is disabled`
+
 * **Fix (Windows):** Open PowerShell and run:
   ```powershell
   Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
   ```
+
   Then reactivate: `.\.venv\Scripts\Activate.ps1`.
 
 ### Issue 2: Celery Worker crashes with `ValueError: not enough values to unpack` on Windows
+
 * **Fix:** Always specify `--pool=solo` on Windows:
   ```powershell
   celery -A app.celery_worker.celery_app worker --loglevel=info --pool=solo
   ```
 
 ### Issue 3: Next.js CORS Error when calling FastAPI
+
 * **Fix:** Ensure `backend/app/main.py` includes `CORSMiddleware` with `allow_origins=["http://localhost:3000"]`.
 
 ### Issue 4: Port 5432 or 6379 Already in Use
+
 * **Fix:** A local PostgreSQL or Redis instance is already running on Windows. Either stop the Windows service via `services.msc` or change the port mapping in `docker-compose.yml` (e.g. `"5433:5432"`).
 
 ---

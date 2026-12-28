@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --background: #080b10;
+  --foreground: #dfe2ee;
+  --surface: #0f131c;
+  --surface-low: #181c24;
+  --surface-container: #1c2028;
+  --surface-high: #262a33;
+  --primary: #4f46e5;
+  --primary-glow: #3b82f6;
+  --accent-emerald: #10b981;
+  --accent-violet: #8b5cf6;
+  --accent-amber: #f59e0b;
+  --accent-crimson: #ef4444;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+}
+
+/* Tailwind theme aliases */
+:root {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Inter, system-ui, -apple-system, sans-serif;
+}
+
+.bg-obsidian-grid {
+  background-color: #080b10;
+  background-image:
+    radial-gradient(circle at 20% 15%, rgba(79, 70, 229, 0.14), transparent 42%),
+    radial-gradient(circle at 80% 80%, rgba(59, 130, 246, 0.1), transparent 45%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+}
+
+.glass-panel {
+  background: rgba(17, 24, 39, 0.72);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
