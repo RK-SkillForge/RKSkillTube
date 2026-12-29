@@ -1,0 +1,53 @@
+version: '3.8'
+
+services:
+  # Primary Relational & Vector Database
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: rkskilltube-postgres
+    restart: always
+    environment:
+      POSTGRES_USER: rkuser
+      POSTGRES_PASSWORD: rkpassword123
+      POSTGRES_DB: rkskilltube_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rkuser -d rkskilltube_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # In-Memory Cache, Rate Limiter & Message Broker
+  redis:
+    image: redis:7.2-alpine
+    container_name: rkskilltube-redis
+    restart: always
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    command: ["redis-server", "--appendonly", "yes"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # Celery Monitoring Dashboard (Flower)
+  flower:
+    image: mher/flower:latest
+    container_name: rkskilltube-flower
+    environment:
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - FLOWER_PORT=5555
+    ports:
+      - "5555:5555"
+    depends_on:
+      - redis
+
+volumes:
+  postgres_data:
+  redis_data:

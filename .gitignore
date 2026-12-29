@@ -49,7 +49,7 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
+/lib/
 lib64/
 parts/
 sdist/
@@ -121,7 +121,9 @@ media/
 uploads/
 temp_media/
 *.m3u8
-*.ts
+media/**/*.ts
+uploads/**/*.ts
+temp_media/**/*.ts
 *.mp4
 !frontend/public/
 

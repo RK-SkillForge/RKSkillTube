@@ -42,9 +42,9 @@ jobs:
 
       - name: Run Tests (if available)
         run: |
-          if [ -d "backend/tests" ] && [ $(find backend/tests -name "test_*.py" | wc -l) -gt 0 ]; then
+          if [ -d "backend/tests/unit" ] && [ $(find backend/tests/unit -name "test_*.py" | wc -l) -gt 0 ]; then
             pip install pytest
-            pytest backend/tests
+            pytest backend/tests/unit
           else
-            echo "No test files created yet. Skipping test execution."
+            echo "No unit test files created yet. Skipping test execution."
           fi
