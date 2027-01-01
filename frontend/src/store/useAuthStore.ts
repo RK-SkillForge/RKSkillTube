@@ -1,8 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-import { STORAGE_KEYS } from "@/lib/constants";
-import { authApi, clearStoredTokens } from "@/services/api";
+import { authApi } from "@/services/api";
 import type { LoginPayload, RegisterPayload, User } from "@/types/auth";
 
 interface AuthState {
@@ -22,6 +21,7 @@ let state: AuthState = {
 };
 
 const listeners = new Set<() => void>();
+let initPromise: Promise<void> | null = null;
 
 function emit(): void {
   listeners.forEach((listener) => listener());
@@ -41,32 +41,32 @@ export const authStore = {
 
   async initialize(): Promise<void> {
     if (state.initialized || typeof window === "undefined") return;
-    const token = window.localStorage.getItem(STORAGE_KEYS.ACCESS_TOKEN);
-    if (!token) {
-      setState({ initialized: true, isAuthenticated: false, user: null });
-      return;
-    }
+    if (initPromise) return initPromise;
 
-    setState({ isLoading: true });
-    try {
-      const user = await authApi.me();
-      window.localStorage.setItem(STORAGE_KEYS.USER_CACHE, JSON.stringify(user));
-      setState({
-        user,
-        isAuthenticated: true,
-        isLoading: false,
-        initialized: true,
-        error: null,
-      });
-    } catch {
-      clearStoredTokens();
-      setState({
-        user: null,
-        isAuthenticated: false,
-        isLoading: false,
-        initialized: true,
-      });
-    }
+    initPromise = (async () => {
+      setState({ isLoading: true });
+      try {
+        const user = await authApi.me();
+        setState({
+          user,
+          isAuthenticated: true,
+          isLoading: false,
+          initialized: true,
+          error: null,
+        });
+      } catch {
+        setState({
+          user: null,
+          isAuthenticated: false,
+          isLoading: false,
+          initialized: true,
+        });
+      }
+    })().finally(() => {
+      initPromise = null;
+    });
+
+    return initPromise;
   },
 
   async login(payload: LoginPayload): Promise<User> {
@@ -74,7 +74,6 @@ export const authStore = {
     try {
       await authApi.login(payload);
       const user = await authApi.me();
-      window.localStorage.setItem(STORAGE_KEYS.USER_CACHE, JSON.stringify(user));
       setState({
         user,
         isAuthenticated: true,
@@ -95,7 +94,6 @@ export const authStore = {
     try {
       await authApi.googleLogin(idToken);
       const user = await authApi.me();
-      window.localStorage.setItem(STORAGE_KEYS.USER_CACHE, JSON.stringify(user));
       setState({
         user,
         isAuthenticated: true,
@@ -129,19 +127,19 @@ export const authStore = {
 
   async logout(): Promise<void> {
     setState({ isLoading: true });
-    await authApi.logout();
-    setState({
-      user: null,
-      isAuthenticated: false,
-      isLoading: false,
-      error: null,
-    });
+    try {
+      await authApi.logout();
+    } finally {
+      setState({
+        user: null,
+        isAuthenticated: false,
+        isLoading: false,
+        error: null,
+      });
+    }
   },
 
   setUser(user: User): void {
-    if (typeof window !== "undefined") {
-      window.localStorage.setItem(STORAGE_KEYS.USER_CACHE, JSON.stringify(user));
-    }
     setState({ user, isAuthenticated: true });
   },
 };

@@ -47,3 +47,12 @@ export interface PaginatedUsersResponse {
   page: number;
   limit: number;
 }
+
+export interface AdminStatsResponse {
+  total_users: number;
+  active_users: number;
+  suspended_users: number;
+  verified_users: number;
+  users_by_role: Record<string, number>;
+  recent_users: User[];
+}
