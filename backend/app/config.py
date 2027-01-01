@@ -13,11 +13,22 @@ class Settings(BaseSettings):
     ALGORITHM: str = "HS256"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 15
     REFRESH_TOKEN_EXPIRE_DAYS: int = 7
+    ACCESS_COOKIE_NAME: str = "rk_access_token"
+    REFRESH_COOKIE_NAME: str = "rk_refresh_token"
+    COOKIE_SAMESITE: str = "lax"
     GOOGLE_CLIENT_ID: str = ""
+
+    @property
+    def cookie_secure(self) -> bool:
+        return self.ENVIRONMENT.lower() == "production"
 
     DATABASE_URL: str
     REDIS_URL: str = "redis://localhost:6379/0"
     FRONTEND_URL: str = "http://localhost:3000"
+
+    SUPER_ADMIN_EMAIL: str = ""
+    SUPER_ADMIN_PASSWORD: str = ""
+    SUPER_ADMIN_NAME: str = "Super Admin"
 
     model_config = SettingsConfigDict(
         env_file=".env",

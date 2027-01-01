@@ -1,19 +1,29 @@
 from typing import Sequence
 from uuid import UUID
 
-from fastapi import Depends
+from fastapi import Depends, Request
 from fastapi.security import OAuth2PasswordBearer
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.config import settings
 from app.core.database import get_db
-from app.core.exceptions import CredentialsException, PermissionDeniedException
+from app.core.exceptions import (
+    CredentialsException,
+    NotFoundException,
+    PermissionDeniedException,
+)
 from app.core.security import JWTError, decode_access_token
+from app.models.channel import Channel
 from app.models.user import User
+from app.repositories.channel_repository import ChannelRepository
 from app.repositories.user_repository import UserRepository
 from app.services.auth_service import AuthService
+from app.services.channel_service import ChannelService
 
-oauth2_scheme = OAuth2PasswordBearer(tokenUrl=f"{settings.API_V1_STR}/auth/login")
+oauth2_scheme = OAuth2PasswordBearer(
+    tokenUrl=f"{settings.API_V1_STR}/auth/login",
+    auto_error=False,
+)
 
 
 def get_user_repository(db: AsyncSession = Depends(get_db)) -> UserRepository:
@@ -28,11 +38,28 @@ def get_auth_service(
     return AuthService(user_repo)
 
 
+def get_channel_repository(db: AsyncSession = Depends(get_db)) -> ChannelRepository:
+    """Provide a ChannelRepository bound to the current async DB session."""
+    return ChannelRepository(db)
+
+
+def get_channel_service(
+    channel_repo: ChannelRepository = Depends(get_channel_repository),
+) -> ChannelService:
+    """Provide a ChannelService instance."""
+    return ChannelService(channel_repo)
+
+
 async def get_current_user(
-    token: str = Depends(oauth2_scheme),
+    request: Request,
+    bearer_token: str | None = Depends(oauth2_scheme),
     user_repo: UserRepository = Depends(get_user_repository),
 ) -> User:
-    """Decode Bearer JWT and fetch the corresponding active user."""
+    """Decode JWT from Authorization header or HttpOnly cookie and fetch the active user."""
+    token = bearer_token or request.cookies.get(settings.ACCESS_COOKIE_NAME)
+    if not token:
+        raise CredentialsException()
+
     try:
         payload = decode_access_token(token)
         sub = payload.get("sub")
@@ -72,3 +99,19 @@ class RoleChecker:
                 f"Operation requires one of roles: {', '.join(sorted(self.allowed_roles))}"
             )
         return current_user
+
+
+async def require_channel_owner(
+    channel_id: UUID,
+    current_user: User = Depends(get_current_active_user),
+    channel_repo: ChannelRepository = Depends(get_channel_repository),
+) -> Channel:
+    """Verify the caller owns the target channel or holds ADMIN role (IDOR guard)."""
+    channel = await channel_repo.get_by_id(channel_id, active_only=False)
+    if channel is None:
+        raise NotFoundException(f"Channel '{channel_id}' not found.")
+    if current_user.role != "ADMIN" and channel.owner_id != current_user.id:
+        raise PermissionDeniedException(
+            "You do not have permission to modify this channel."
+        )
+    return channel

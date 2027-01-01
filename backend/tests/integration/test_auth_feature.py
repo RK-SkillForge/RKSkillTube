@@ -390,3 +390,47 @@ async def test_admin_rbac_and_user_governance(
         json={"email": student_email, "password": "Password123!"},
     )
     assert blocked_login.status_code == 401
+
+
+@pytest.mark.asyncio
+async def test_httponly_cookie_auth_flow(client: AsyncClient):
+    email = _unique_email("cookie")
+    password = "Password123!"
+    reg_res = await client.post(
+        "/api/v1/auth/register",
+        json={"email": email, "password": password, "full_name": "Cookie User"},
+    )
+    assert reg_res.status_code == 201
+
+    login_res = await client.post(
+        "/api/v1/auth/login",
+        json={"email": email, "password": password},
+    )
+    assert login_res.status_code == 200
+    set_cookies = login_res.headers.get_list("set-cookie")
+    assert any(
+        c.startswith(f"{settings.ACCESS_COOKIE_NAME}=") and "HttpOnly" in c
+        for c in set_cookies
+    )
+    assert any(
+        c.startswith(f"{settings.REFRESH_COOKIE_NAME}=") and "HttpOnly" in c
+        for c in set_cookies
+    )
+
+    # Access protected route using HttpOnly cookies (no Authorization header)
+    me_res = await client.get("/api/v1/users/me")
+    assert me_res.status_code == 200
+    assert me_res.json()["email"] == email
+
+    # Refresh using HttpOnly cookie (no JSON body)
+    refresh_res = await client.post("/api/v1/auth/refresh")
+    assert refresh_res.status_code == 200
+
+    # Logout using HttpOnly cookies clears cookies and revokes session
+    logout_res = await client.post("/api/v1/auth/logout")
+    assert logout_res.status_code == 200
+
+    after_me = await client.get("/api/v1/users/me")
+    assert after_me.status_code == 401
+    after_refresh = await client.post("/api/v1/auth/refresh")
+    assert after_refresh.status_code == 401
