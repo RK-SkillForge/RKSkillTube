@@ -8,10 +8,7 @@ from app.core.exceptions import NotFoundException
 from app.models.user import User
 from app.repositories.user_repository import UserRepository
 from app.schemas.user import (
-<<<<<<< HEAD
     AdminStatsResponse,
-=======
->>>>>>> upstream/main
     PaginatedUsersResponse,
     UserResponse,
     UserRole,
@@ -26,7 +23,6 @@ router = APIRouter(
 )
 
 
-<<<<<<< HEAD
 @router.get("/stats", response_model=AdminStatsResponse)
 async def get_admin_stats(
     user_repo: UserRepository = Depends(get_user_repository),
@@ -43,8 +39,6 @@ async def get_admin_stats(
     )
 
 
-=======
->>>>>>> upstream/main
 @router.get("/users", response_model=PaginatedUsersResponse)
 async def list_users(
     page: int = Query(1, ge=1),

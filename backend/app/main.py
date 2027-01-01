@@ -1,21 +1,15 @@
-<<<<<<< HEAD
 from contextlib import asynccontextmanager
 import logging
 
 from fastapi import Depends, FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
-=======
-from fastapi import Depends, FastAPI, HTTPException
-from fastapi.middleware.cors import CORSMiddleware
->>>>>>> upstream/main
 from sqlalchemy import text
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.api.v1.router import api_router
 from app.config import settings
 from app.core.database import get_db
-<<<<<<< HEAD
 from app.core.seed import ensure_super_admin
 
 logger = logging.getLogger(__name__)
@@ -48,13 +42,6 @@ async def catch_unhandled_exceptions_middleware(request: Request, call_next):
 
 
 # Allow Next.js frontend origin (added last so it wraps all responses including 500s)
-=======
-
-app = FastAPI(title="RKSkillTube API", version="1.0.0")
-app.include_router(api_router, prefix=settings.API_V1_STR)
-
-# Allow Next.js frontend origin
->>>>>>> upstream/main
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[settings.FRONTEND_URL],

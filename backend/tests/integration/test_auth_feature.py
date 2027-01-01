@@ -390,7 +390,6 @@ async def test_admin_rbac_and_user_governance(
         json={"email": student_email, "password": "Password123!"},
     )
     assert blocked_login.status_code == 401
-<<<<<<< HEAD
 
 
 @pytest.mark.asyncio
@@ -435,5 +434,3 @@ async def test_httponly_cookie_auth_flow(client: AsyncClient):
     assert after_me.status_code == 401
     after_refresh = await client.post("/api/v1/auth/refresh")
     assert after_refresh.status_code == 401
-=======
->>>>>>> upstream/main

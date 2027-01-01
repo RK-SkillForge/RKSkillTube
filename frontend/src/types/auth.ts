@@ -47,7 +47,6 @@ export interface PaginatedUsersResponse {
   page: number;
   limit: number;
 }
-<<<<<<< HEAD
 
 export interface AdminStatsResponse {
   total_users: number;
@@ -57,5 +56,3 @@ export interface AdminStatsResponse {
   users_by_role: Record<string, number>;
   recent_users: User[];
 }
-=======
->>>>>>> upstream/main

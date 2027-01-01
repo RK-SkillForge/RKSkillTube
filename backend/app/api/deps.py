@@ -1,17 +1,12 @@
 from typing import Sequence
 from uuid import UUID
 
-<<<<<<< HEAD
 from fastapi import Depends, Request
-=======
-from fastapi import Depends
->>>>>>> upstream/main
 from fastapi.security import OAuth2PasswordBearer
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.config import settings
 from app.core.database import get_db
-<<<<<<< HEAD
 from app.core.exceptions import (
     CredentialsException,
     NotFoundException,
@@ -29,15 +24,6 @@ oauth2_scheme = OAuth2PasswordBearer(
     tokenUrl=f"{settings.API_V1_STR}/auth/login",
     auto_error=False,
 )
-=======
-from app.core.exceptions import CredentialsException, PermissionDeniedException
-from app.core.security import JWTError, decode_access_token
-from app.models.user import User
-from app.repositories.user_repository import UserRepository
-from app.services.auth_service import AuthService
-
-oauth2_scheme = OAuth2PasswordBearer(tokenUrl=f"{settings.API_V1_STR}/auth/login")
->>>>>>> upstream/main
 
 
 def get_user_repository(db: AsyncSession = Depends(get_db)) -> UserRepository:
@@ -52,7 +38,6 @@ def get_auth_service(
     return AuthService(user_repo)
 
 
-<<<<<<< HEAD
 def get_channel_repository(db: AsyncSession = Depends(get_db)) -> ChannelRepository:
     """Provide a ChannelRepository bound to the current async DB session."""
     return ChannelRepository(db)
@@ -75,13 +60,6 @@ async def get_current_user(
     if not token:
         raise CredentialsException()
 
-=======
-async def get_current_user(
-    token: str = Depends(oauth2_scheme),
-    user_repo: UserRepository = Depends(get_user_repository),
-) -> User:
-    """Decode Bearer JWT and fetch the corresponding active user."""
->>>>>>> upstream/main
     try:
         payload = decode_access_token(token)
         sub = payload.get("sub")
@@ -121,7 +99,6 @@ class RoleChecker:
                 f"Operation requires one of roles: {', '.join(sorted(self.allowed_roles))}"
             )
         return current_user
-<<<<<<< HEAD
 
 
 async def require_channel_owner(
@@ -138,5 +115,3 @@ async def require_channel_owner(
             "You do not have permission to modify this channel."
         )
     return channel
-=======
->>>>>>> upstream/main

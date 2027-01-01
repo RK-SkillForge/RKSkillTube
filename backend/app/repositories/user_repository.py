@@ -231,7 +231,6 @@ class UserRepository:
         )
         items_result = await self.db.execute(items_stmt)
         return list(items_result.scalars().all()), total
-<<<<<<< HEAD
 
     async def get_admin_stats(self, *, recent_limit: int = 5) -> dict:
         """Return aggregate platform user counts and recent signups for the admin dashboard."""
@@ -271,5 +270,3 @@ class UserRepository:
             "users_by_role": users_by_role,
             "recent_users": recent_users,
         }
-=======
->>>>>>> upstream/main
