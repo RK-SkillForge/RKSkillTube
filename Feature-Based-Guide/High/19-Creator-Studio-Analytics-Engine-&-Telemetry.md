@@ -110,6 +110,17 @@ The telemetry and analytics architecture integrates Next.js client beacons, Fast
   - [frontend/src/hooks/useVideoAnalytics.ts](file:///e:/Projects/Open%20Source%20Contributions/RKSkillTube/frontend/src/hooks/useVideoAnalytics.ts): Empty placeholder for the client telemetry collection hook.
   - [frontend/src/hooks/useWatchProgress.ts](file:///e:/Projects/Open%20Source%20Contributions/RKSkillTube/frontend/src/hooks/useWatchProgress.ts): Watch progress hook.
 
+
+#### UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Creator Analytics & Insights Dashboard (Retention Curves, Traffic Sources & Watch Time):**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/04-RKSkillTube - Creator Analytics & Insights Dashboard/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/04-RKSkillTube%20-%20Creator%20Analytics%20&%20Insights%20Dashboard/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Creator Studio Dashboard (Overview KPIs):**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/01-RKSkillTube - Creator Studio Dashboard/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/01-RKSkillTube%20-%20Creator%20Studio%20Dashboard/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
 ---
 
 ## 4. Functional Requirements
@@ -830,3 +841,16 @@ graph TD
   ```powershell
   Get-FileHash -Path "Feature Based Guide\High\19-Creator-Studio-Analytics-Engine-&-Telemetry.md" -Algorithm MD5
   ```
+
+---
+
+## 22. UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Creator Analytics & Insights Dashboard (Retention Curves, Traffic Sources & Watch Time):**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/04-RKSkillTube - Creator Analytics & Insights Dashboard/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/04-RKSkillTube%20-%20Creator%20Analytics%20&%20Insights%20Dashboard/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Creator Studio Dashboard (Overview KPIs):**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/01-RKSkillTube - Creator Studio Dashboard/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/01-RKSkillTube%20-%20Creator%20Studio%20Dashboard/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`

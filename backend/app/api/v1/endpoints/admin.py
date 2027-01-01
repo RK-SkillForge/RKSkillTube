@@ -8,6 +8,7 @@ from app.core.exceptions import NotFoundException
 from app.models.user import User
 from app.repositories.user_repository import UserRepository
 from app.schemas.user import (
+    AdminStatsResponse,
     PaginatedUsersResponse,
     UserResponse,
     UserRole,
@@ -20,6 +21,22 @@ router = APIRouter(
     tags=["Admin"],
     dependencies=[Depends(RoleChecker(["ADMIN"]))],
 )
+
+
+@router.get("/stats", response_model=AdminStatsResponse)
+async def get_admin_stats(
+    user_repo: UserRepository = Depends(get_user_repository),
+) -> AdminStatsResponse:
+    """Return platform-wide user and RBAC overview metrics (ADMIN only)."""
+    stats = await user_repo.get_admin_stats()
+    return AdminStatsResponse(
+        total_users=stats["total_users"],
+        active_users=stats["active_users"],
+        suspended_users=stats["suspended_users"],
+        verified_users=stats["verified_users"],
+        users_by_role=stats["users_by_role"],
+        recent_users=[UserResponse.model_validate(u) for u in stats["recent_users"]],
+    )
 
 
 @router.get("/users", response_model=PaginatedUsersResponse)

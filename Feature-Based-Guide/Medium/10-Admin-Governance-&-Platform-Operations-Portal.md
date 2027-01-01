@@ -102,6 +102,29 @@ An inspection of the workspace reveals the physical foundation and scaffolded pl
   - `frontend/src/components/admin/ReportTriageCard.tsx`: **Does not exist yet.** Must be created.
   - `frontend/src/components/admin/MetricKpiCard.tsx`: **Does not exist yet.** Must be created.
 
+
+#### UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Super Admin Operations Dashboard (Master Command Center):**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/01-RKSkillTube - Super Admin Operations Dashboard/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/01-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Content Moderation & Quality Review Queue:**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/03-RKSkillTube - Content Moderation & Quality Review Queue/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/03-RKSkillTube%20-%20Content%20Moderation%20&%20Quality%20Review%20Queue/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Legal Dispute & DMCA Compliance Console:**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/04-RKSkillTube - Legal Dispute & DMCA Compliance Console/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/04-RKSkillTube%20-%20Legal%20Dispute%20&%20DMCA%20Compliance%20Console/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **User & Channel Governance Directory:**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/06-RKSkillTube - User & Channel Governance Directory/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/06-RKSkillTube%20-%20User%20&%20Channel%20Governance%20Directory/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Security & Audit Logs Console:**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/08-RKSkillTube - Security & Audit Logs Console/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/08-RKSkillTube%20-%20Security%20&%20Audit%20Logs%20Console/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Global Platform Settings:**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/09-RKSkillTube - Global Platform Settings/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/09-RKSkillTube%20-%20Global%20Platform%20Settings/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
 ---
 
 ## 4. Functional Requirements
@@ -780,3 +803,28 @@ Before submitting a PR for this feature:
   ```powershell
   Get-FileHash -Path "Feature Based Guide\10-Admin-Governance-&-Platform-Operations-Portal.md" -Algorithm MD5
   ```
+
+---
+
+## 22. UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Super Admin Operations Dashboard (Master Command Center):**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/01-RKSkillTube - Super Admin Operations Dashboard/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/01-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Content Moderation & Quality Review Queue:**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/03-RKSkillTube - Content Moderation & Quality Review Queue/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/03-RKSkillTube%20-%20Content%20Moderation%20&%20Quality%20Review%20Queue/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Legal Dispute & DMCA Compliance Console:**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/04-RKSkillTube - Legal Dispute & DMCA Compliance Console/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/04-RKSkillTube%20-%20Legal%20Dispute%20&%20DMCA%20Compliance%20Console/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **User & Channel Governance Directory:**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/06-RKSkillTube - User & Channel Governance Directory/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/06-RKSkillTube%20-%20User%20&%20Channel%20Governance%20Directory/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Security & Audit Logs Console:**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/08-RKSkillTube - Security & Audit Logs Console/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/08-RKSkillTube%20-%20Security%20&%20Audit%20Logs%20Console/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Global Platform Settings:**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/09-RKSkillTube - Global Platform Settings/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/09-RKSkillTube%20-%20Global%20Platform%20Settings/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`

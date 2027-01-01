@@ -113,6 +113,17 @@ The Notification Dispatch Engine integrates across FastAPI, Celery, Redis, Postg
   - [frontend/public](file:///e:/Projects/Open%20Source%20Contributions/RKSkillTube/frontend/public): Public directory with base icons. Missing `sw.js` (WebPush Service Worker).
   - [frontend/src/app/(main)/settings/notifications/page.tsx](file:///e:/Projects/Open%20Source%20Contributions/RKSkillTube/frontend/src/app/(main)/settings/notifications/page.tsx): Notification preference settings page route.
 
+
+#### UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **User Profile & Notification Preferences:**
+  - Folder: [`UI/01-Authentication/User/User-Profile/`](../../UI/01-Authentication/User/User-Profile/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Infrastructure & Distributed Engine Dashboard (Celery Workers & Queues):**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/05-RKSkillTube - Infrastructure & Distributed Engine Dashboard/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/05-RKSkillTube%20-%20Infrastructure%20&%20Distributed%20Engine%20Dashboard/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
 ---
 
 ## 4. Functional Requirements
@@ -758,3 +769,16 @@ graph TD
   ```powershell
   Get-FileHash -Path "Feature Based Guide\15-Multi-Channel-Notification-Dispatch-Worker.md" -Algorithm MD5
   ```
+
+---
+
+## 22. UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **User Profile & Notification Preferences:**
+  - Folder: [`UI/01-Authentication/User/User-Profile/`](../../UI/01-Authentication/User/User-Profile/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Infrastructure & Distributed Engine Dashboard (Celery Workers & Queues):**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/05-RKSkillTube - Infrastructure & Distributed Engine Dashboard/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/05-RKSkillTube%20-%20Infrastructure%20&%20Distributed%20Engine%20Dashboard/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`

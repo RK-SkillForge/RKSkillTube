@@ -107,6 +107,20 @@ An inspection of the workspace reveals the physical foundation ready for this fe
   - `frontend/src/services/commentService.ts`: **Does not exist yet.** Must be created.
   - `frontend/src/types/comment.ts`: **Does not exist yet.** Must be created.
 
+
+#### UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Watch Room (Like/Dislike, Subscribe & 1-Level Threaded Comments):**
+  - Folder: [`UI/03-RKSkillTube - Course & Video Watch Room/01-RKSkillTube - Course & Video Watch Room/`](../../UI/03-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/01-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Subscribed Channels Feed:**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/02-RKSkillTube - Subscriptions Feed/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/02-RKSkillTube%20-%20Subscriptions%20Feed/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Creator Comments & Student Q&A Management Inbox:**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/06-RKSkillTube - Comments & Student Q&A Management Inbox/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/06-RKSkillTube%20-%20Comments%20&%20Student%20Q&A%20Management%20Inbox/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
 ---
 
 ## 4. Functional Requirements
@@ -862,3 +876,19 @@ Before submitting a PR for this feature:
   ```powershell
   Get-FileHash -Path "Feature Based Guide\04-Social-Interactions-&-Engagement.md" -Algorithm MD5
   ```
+
+---
+
+## 22. UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Watch Room (Like/Dislike, Subscribe & 1-Level Threaded Comments):**
+  - Folder: [`UI/03-RKSkillTube - Course & Video Watch Room/01-RKSkillTube - Course & Video Watch Room/`](../../UI/03-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/01-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Subscribed Channels Feed:**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/02-RKSkillTube - Subscriptions Feed/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/02-RKSkillTube%20-%20Subscriptions%20Feed/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Creator Comments & Student Q&A Management Inbox:**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/06-RKSkillTube - Comments & Student Q&A Management Inbox/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/06-RKSkillTube%20-%20Comments%20&%20Student%20Q&A%20Management%20Inbox/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`

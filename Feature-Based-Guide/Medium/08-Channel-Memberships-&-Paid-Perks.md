@@ -104,6 +104,17 @@ An inspection of the repository reveals the scaffolded foundation ready for mone
   - `frontend/src/components/channel/MembershipTierModal.tsx`: **Does not exist yet.** Must be proposed for patron tier selection.
   - `frontend/src/components/comment/MemberBadge.tsx`: **Does not exist yet.** Must be proposed for loyalty badge rendering.
 
+
+#### UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Creator Monetization, Membership Tiers & Payouts Operations:**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/05-RKSkillTube - Creator Monetization & Payouts Operations/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/05-RKSkillTube%20-%20Creator%20Monetization%20&%20Payouts%20Operations/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Channel & Studio Customization (Vanity URL & Branding):**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/07-RKSkillTube - Channel & Studio Customization/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/07-RKSkillTube%20-%20Channel%20&%20Studio%20Customization/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
 ---
 
 ## 4. Functional Requirements
@@ -812,3 +823,16 @@ Before submitting a PR for this feature:
   ```powershell
   Get-FileHash -Path "Feature Based Guide\08-Channel-Memberships-&-Paid-Perks.md" -Algorithm MD5
   ```
+
+---
+
+## 22. UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Creator Monetization, Membership Tiers & Payouts Operations:**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/05-RKSkillTube - Creator Monetization & Payouts Operations/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/05-RKSkillTube%20-%20Creator%20Monetization%20&%20Payouts%20Operations/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Channel & Studio Customization (Vanity URL & Branding):**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/07-RKSkillTube - Channel & Studio Customization/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/07-RKSkillTube%20-%20Channel%20&%20Studio%20Customization/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`

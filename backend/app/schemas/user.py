@@ -162,3 +162,14 @@ class PaginatedUsersResponse(BaseModel):
     page: int
     limit: int
 
+
+class AdminStatsResponse(BaseModel):
+    """Response schema for GET /api/v1/admin/stats."""
+
+    total_users: int
+    active_users: int
+    suspended_users: int
+    verified_users: int
+    users_by_role: dict[str, int]
+    recent_users: list[UserResponse]
+

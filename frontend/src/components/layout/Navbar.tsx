@@ -180,11 +180,11 @@ export function Navbar({ onToggleSidebar }: NavbarProps) {
                   )}
                   {isAdmin && (
                     <Link
-                      href={ROUTES.ADMIN_USERS}
+                      href={ROUTES.ADMIN_DASHBOARD}
                       onClick={() => setMenuOpen(false)}
                       className="block rounded-xl px-3 py-2 text-amber-300 transition hover:bg-amber-500/10"
                     >
-                      Admin User Governance
+                      Admin Operations
                     </Link>
                   )}
                   <button

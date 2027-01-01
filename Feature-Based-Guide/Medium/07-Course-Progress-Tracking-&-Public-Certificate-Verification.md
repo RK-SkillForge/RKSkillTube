@@ -96,6 +96,20 @@ An inspection of the workspace reveals the following scaffolding ready for this 
   - [frontend/src/app/(main)/courses/[courseId]/page.tsx](file:///e:/Projects/Open%20Source%20Contributions/RKSkillTube/frontend/src/app/(main)/courses/%5BcourseId%5D/page.tsx): Course view page where certificate eligibility banner is displayed.
   - `frontend/src/app/(main)/certificates/verify/[certificateNumber]/page.tsx`: **Does not exist yet.** Must be created for public verification.
 
+
+#### UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Certificate of Completion & Public Credential Verification:**
+  - Folder: [`UI/03-RKSkillTube - Course & Video Watch Room/03-RKSkillTube - Certificate of Completion & Credential Verification/`](../../UI/03-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/03-RKSkillTube%20-%20Certificate%20of%20Completion%20&%20Credential%20Verification/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Course Curriculum & Syllabus Detail (Lesson Completion & Progress):**
+  - Folder: [`UI/03-RKSkillTube - Course & Video Watch Room/02-RKSkillTube - Course Curriculum & Syllabus Detail/`](../../UI/03-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/02-RKSkillTube%20-%20Course%20Curriculum%20&%20Syllabus%20Detail/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Course & Video Watch Room (Playback Progress Heartbeat):**
+  - Folder: [`UI/03-RKSkillTube - Course & Video Watch Room/01-RKSkillTube - Course & Video Watch Room/`](../../UI/03-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/01-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
 ---
 
 ## 4. Functional Requirements
@@ -781,3 +795,19 @@ Before submitting a PR for this feature:
   ```powershell
   Get-FileHash -Path "Feature Based Guide\07-Course-Progress-Tracking-&-Public-Certificate-Verification.md" -Algorithm MD5
   ```
+
+---
+
+## 22. UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Certificate of Completion & Public Credential Verification:**
+  - Folder: [`UI/03-RKSkillTube - Course & Video Watch Room/03-RKSkillTube - Certificate of Completion & Credential Verification/`](../../UI/03-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/03-RKSkillTube%20-%20Certificate%20of%20Completion%20&%20Credential%20Verification/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Course Curriculum & Syllabus Detail (Lesson Completion & Progress):**
+  - Folder: [`UI/03-RKSkillTube - Course & Video Watch Room/02-RKSkillTube - Course Curriculum & Syllabus Detail/`](../../UI/03-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/02-RKSkillTube%20-%20Course%20Curriculum%20&%20Syllabus%20Detail/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Course & Video Watch Room (Playback Progress Heartbeat):**
+  - Folder: [`UI/03-RKSkillTube - Course & Video Watch Room/01-RKSkillTube - Course & Video Watch Room/`](../../UI/03-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/01-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`

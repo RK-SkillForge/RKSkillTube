@@ -96,6 +96,20 @@ An audit of the codebase confirms the physical foundation and scaffolded placeho
   - [frontend/src/services/courseService.ts](file:///e:/Projects/Open%20Source%20Contributions/RKSkillTube/frontend/src/services/courseService.ts): Course API client methods placeholder.
   - [frontend/src/types/course.ts](file:///e:/Projects/Open%20Source%20Contributions/RKSkillTube/frontend/src/types/course.ts): TypeScript interfaces placeholder.
 
+
+#### UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Course Curriculum Builder (Creator Studio Syllabus Tree):**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/03-RKSkillTube - Course Curriculum Builder/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/03-RKSkillTube%20-%20Course%20Curriculum%20Builder/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Course Curriculum & Syllabus Detail (Free Previews & Enrollment Gate):**
+  - Folder: [`UI/03-RKSkillTube - Course & Video Watch Room/02-RKSkillTube - Course Curriculum & Syllabus Detail/`](../../UI/03-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/02-RKSkillTube%20-%20Course%20Curriculum%20&%20Syllabus%20Detail/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Explore & Learning Feed (Course Discovery Cards):**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/01-RKSkillTube - Explore & Learning Feed/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/01-RKSkillTube%20-%20Explore%20&%20Learning%20Feed/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
 ---
 
 ## 4. Functional Requirements
@@ -887,3 +901,19 @@ Before submitting a PR for this feature:
   ```powershell
   Get-FileHash -Path "Feature Based Guide\06-Course-Syllabus-Builder-&-Enrollments.md" -Algorithm MD5
   ```
+
+---
+
+## 22. UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Course Curriculum Builder (Creator Studio Syllabus Tree):**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/03-RKSkillTube - Course Curriculum Builder/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/03-RKSkillTube%20-%20Course%20Curriculum%20Builder/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Course Curriculum & Syllabus Detail (Free Previews & Enrollment Gate):**
+  - Folder: [`UI/03-RKSkillTube - Course & Video Watch Room/02-RKSkillTube - Course Curriculum & Syllabus Detail/`](../../UI/03-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/02-RKSkillTube%20-%20Course%20Curriculum%20&%20Syllabus%20Detail/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Explore & Learning Feed (Course Discovery Cards):**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/01-RKSkillTube - Explore & Learning Feed/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/01-RKSkillTube%20-%20Explore%20&%20Learning%20Feed/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`

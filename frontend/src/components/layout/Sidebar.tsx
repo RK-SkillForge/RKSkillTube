@@ -27,7 +27,7 @@ const LEARNING_TRACKS = [
 
 export function Sidebar({ open }: SidebarProps) {
   const pathname = usePathname();
-  const { isCreator, isAdmin } = useAuth();
+  const { isAuthenticated, isCreator, isAdmin } = useAuth();
 
   if (!open) return null;
 
@@ -75,12 +75,24 @@ export function Sidebar({ open }: SidebarProps) {
         </div>
 
         {/* Role-Based Consoles */}
-        {(isCreator || isAdmin) && (
+        {(isAuthenticated || isCreator || isAdmin) && (
           <div>
             <p className="px-3.5 font-mono text-[10px] font-semibold uppercase tracking-widest text-slate-500">
               RBAC Consoles
             </p>
             <div className="mt-2 space-y-1">
+              {isAuthenticated && (
+                <Link
+                  href={ROUTES.STUDIO_CHANNEL}
+                  className={`block rounded-xl px-3.5 py-2 text-sm transition ${
+                    pathname === ROUTES.STUDIO_CHANNEL
+                      ? "bg-indigo-500/15 text-indigo-300"
+                      : "text-slate-300 hover:bg-white/[0.05] hover:text-white"
+                  }`}
+                >
+                  Channel &amp; Studio
+                </Link>
+              )}
               {isCreator && (
                 <Link
                   href={ROUTES.STUDIO}
@@ -95,14 +107,14 @@ export function Sidebar({ open }: SidebarProps) {
               )}
               {isAdmin && (
                 <Link
-                  href={ROUTES.ADMIN_USERS}
+                  href={ROUTES.ADMIN_DASHBOARD}
                   className={`block rounded-xl px-3.5 py-2 text-sm transition ${
                     pathname.startsWith("/admin")
                       ? "bg-amber-500/15 text-amber-300"
                       : "text-amber-300/90 hover:bg-amber-500/10"
                   }`}
                 >
-                  Admin Governance
+                  Admin Console
                 </Link>
               )}
             </div>

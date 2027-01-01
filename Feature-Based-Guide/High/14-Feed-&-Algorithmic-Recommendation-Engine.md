@@ -103,6 +103,23 @@ The recommendation subsystem integrates FastAPI, Celery, Redis, PostgreSQL, and 
   - [frontend/src/app/(main)/watch/[videoId]/page.tsx](file:///e:/Projects/Open%20Source%20Contributions/RKSkillTube/frontend/src/app/(main)/watch/[videoId]/page.tsx): Empty placeholder for Watch page with "Up Next" rail.
   - [frontend/src/components/video/VideoCard.tsx](file:///e:/Projects/Open%20Source%20Contributions/RKSkillTube/frontend/src/components/video/VideoCard.tsx): Empty placeholder for video card rendering.
 
+
+#### UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Personalized Home Discovery Feed:**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/01-RKSkillTube - Explore & Learning Feed/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/01-RKSkillTube%20-%20Explore%20&%20Learning%20Feed/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Chronological Subscriptions Feed:**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/02-RKSkillTube - Subscriptions Feed/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/02-RKSkillTube%20-%20Subscriptions%20Feed/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Trending & Velocity Leaderboards Feed:**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/03-RKSkillTube - Trending & Explore Feed/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/03-RKSkillTube%20-%20Trending%20&%20Explore%20Feed/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Watch Next / Related Recommendations Rail:**
+  - Folder: [`UI/03-RKSkillTube - Course & Video Watch Room/01-RKSkillTube - Course & Video Watch Room/`](../../UI/03-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/01-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
 ---
 
 ## 4. Functional Requirements
@@ -715,3 +732,22 @@ graph TD
   ```powershell
   Get-FileHash -Path "Feature Based Guide\14-Feed-&-Algorithmic-Recommendation-Engine.md" -Algorithm MD5
   ```
+
+---
+
+## 22. UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Personalized Home Discovery Feed:**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/01-RKSkillTube - Explore & Learning Feed/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/01-RKSkillTube%20-%20Explore%20&%20Learning%20Feed/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Chronological Subscriptions Feed:**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/02-RKSkillTube - Subscriptions Feed/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/02-RKSkillTube%20-%20Subscriptions%20Feed/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Trending & Velocity Leaderboards Feed:**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/03-RKSkillTube - Trending & Explore Feed/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/03-RKSkillTube%20-%20Trending%20&%20Explore%20Feed/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Watch Next / Related Recommendations Rail:**
+  - Folder: [`UI/03-RKSkillTube - Course & Video Watch Room/01-RKSkillTube - Course & Video Watch Room/`](../../UI/03-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/01-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`

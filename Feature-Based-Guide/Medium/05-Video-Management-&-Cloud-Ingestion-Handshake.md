@@ -106,6 +106,20 @@ An audit of the RKSkillTube codebase reveals existing scaffolding prepared for v
   - [frontend/src/services/videoService.ts](file:///e:/Projects/Open%20Source%20Contributions/RKSkillTube/frontend/src/services/videoService.ts): Video API client methods placeholder.
   - [frontend/src/types/video.ts](file:///e:/Projects/Open%20Source%20Contributions/RKSkillTube/frontend/src/types/video.ts): TypeScript interfaces placeholder.
 
+
+#### UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Asynchronous Video & Course Upload Studio (Presigned Upload Dock):**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/09-RKSkillTube - Asynchronous Video & Course Upload Studio/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/09-RKSkillTube%20-%20Asynchronous%20Video%20&%20Course%20Upload%20Studio/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Content & Videos Management Studio (Metadata, Visibility & Lifecycle):**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/02-RKSkillTube - Content & Videos Management Studio/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/02-RKSkillTube%20-%20Content%20&%20Videos%20Management%20Studio/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Course & Video Watch Room (Playback):**
+  - Folder: [`UI/03-RKSkillTube - Course & Video Watch Room/01-RKSkillTube - Course & Video Watch Room/`](../../UI/03-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/01-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
 ---
 
 ## 4. Functional Requirements
@@ -786,3 +800,19 @@ Before submitting a PR for this feature:
   ```powershell
   Get-FileHash -Path "Feature Based Guide\05-Video-Management-&-Cloud-Ingestion-Handshake.md" -Algorithm MD5
   ```
+
+---
+
+## 22. UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Asynchronous Video & Course Upload Studio (Presigned Upload Dock):**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/09-RKSkillTube - Asynchronous Video & Course Upload Studio/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/09-RKSkillTube%20-%20Asynchronous%20Video%20&%20Course%20Upload%20Studio/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Content & Videos Management Studio (Metadata, Visibility & Lifecycle):**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/02-RKSkillTube - Content & Videos Management Studio/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/02-RKSkillTube%20-%20Content%20&%20Videos%20Management%20Studio/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Course & Video Watch Room (Playback):**
+  - Folder: [`UI/03-RKSkillTube - Course & Video Watch Room/01-RKSkillTube - Course & Video Watch Room/`](../../UI/03-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/01-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`

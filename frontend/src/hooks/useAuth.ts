@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { useAuthStore } from "@/store/useAuthStore";
+import { authStore, useAuthStore } from "@/store/useAuthStore";
 import type { UserRole } from "@/types/auth";
 
 export function useAuth() {
@@ -9,9 +9,9 @@ export function useAuth() {
 
   useEffect(() => {
     if (!store.initialized) {
-      void store.initialize();
+      void authStore.initialize();
     }
-  }, [store.initialized, store]);
+  }, [store.initialized]);
 
   const hasRole = (...roles: UserRole[]): boolean => {
     if (!store.user) return false;

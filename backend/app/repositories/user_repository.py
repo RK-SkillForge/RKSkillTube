@@ -231,3 +231,42 @@ class UserRepository:
         )
         items_result = await self.db.execute(items_stmt)
         return list(items_result.scalars().all()), total
+
+    async def get_admin_stats(self, *, recent_limit: int = 5) -> dict:
+        """Return aggregate platform user counts and recent signups for the admin dashboard."""
+        total = int((await self.db.execute(select(func.count(User.id)))).scalar_one())
+        active = int(
+            (
+                await self.db.execute(
+                    select(func.count(User.id)).where(User.is_active.is_(True))
+                )
+            ).scalar_one()
+        )
+        verified = int(
+            (
+                await self.db.execute(
+                    select(func.count(User.id)).where(User.is_verified.is_(True))
+                )
+            ).scalar_one()
+        )
+
+        role_rows = (
+            await self.db.execute(
+                select(User.role, func.count(User.id)).group_by(User.role)
+            )
+        ).all()
+        users_by_role = {"USER": 0, "CREATOR": 0, "ADMIN": 0}
+        for role_name, count in role_rows:
+            users_by_role[str(role_name)] = int(count)
+
+        recent_stmt = select(User).order_by(User.created_at.desc()).limit(recent_limit)
+        recent_users = list((await self.db.execute(recent_stmt)).scalars().all())
+
+        return {
+            "total_users": total,
+            "active_users": active,
+            "suspended_users": max(0, total - active),
+            "verified_users": verified,
+            "users_by_role": users_by_role,
+            "recent_users": recent_users,
+        }
