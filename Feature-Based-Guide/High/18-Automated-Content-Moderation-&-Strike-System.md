@@ -108,6 +108,23 @@ The automated moderation subsystem integrates FastAPI, Celery, Redis, PostgreSQL
   - [frontend/src/app/(admin)/admin/moderation/page.tsx](file:///e:/Projects/Open%20Source%20Contributions/RKSkillTube/frontend/src/app/(admin)/admin/moderation/page.tsx): Empty placeholder for moderator review queue.
   - [frontend/src/app/(creator)/studio/dashboard/page.tsx](file:///e:/Projects/Open%20Source%20Contributions/RKSkillTube/frontend/src/app/(creator)/studio/dashboard/page.tsx): Studio dashboard. Needs strike warning alert banner.
 
+
+#### UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Content Moderation & Quality Review Queue:**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/03-RKSkillTube - Content Moderation & Quality Review Queue/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/03-RKSkillTube%20-%20Content%20Moderation%20&%20Quality%20Review%20Queue/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Legal Dispute & DMCA Compliance Console:**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/04-RKSkillTube - Legal Dispute & DMCA Compliance Console/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/04-RKSkillTube%20-%20Legal%20Dispute%20&%20DMCA%20Compliance%20Console/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Security & WAF Console:**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/07-RKSkillTube - Security & WAF Console/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/07-RKSkillTube%20-%20Security%20&%20WAF%20Console/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Creator Studio Dashboard (Channel Warnings & Strike Status):**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/01-RKSkillTube - Creator Studio Dashboard/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/01-RKSkillTube%20-%20Creator%20Studio%20Dashboard/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
 ---
 
 ## 4. Functional Requirements
@@ -815,3 +832,22 @@ graph TD
   ```powershell
   Get-FileHash -Path "Feature Based Guide\High\18-Automated-Content-Moderation-&-Strike-System.md" -Algorithm MD5
   ```
+
+---
+
+## 22. UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Content Moderation & Quality Review Queue:**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/03-RKSkillTube - Content Moderation & Quality Review Queue/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/03-RKSkillTube%20-%20Content%20Moderation%20&%20Quality%20Review%20Queue/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Legal Dispute & DMCA Compliance Console:**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/04-RKSkillTube - Legal Dispute & DMCA Compliance Console/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/04-RKSkillTube%20-%20Legal%20Dispute%20&%20DMCA%20Compliance%20Console/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Security & WAF Console:**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/07-RKSkillTube - Security & WAF Console/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/07-RKSkillTube%20-%20Security%20&%20WAF%20Console/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Creator Studio Dashboard (Channel Warnings & Strike Status):**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/01-RKSkillTube - Creator Studio Dashboard/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/01-RKSkillTube%20-%20Creator%20Studio%20Dashboard/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`

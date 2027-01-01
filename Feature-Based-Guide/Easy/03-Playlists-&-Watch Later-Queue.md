@@ -97,6 +97,20 @@ A physical inspection of the RKSkillTube repository shows the existing scaffoldi
   - `frontend/src/store/usePlaylistStore.ts`: **Does not exist yet.** Must be created.
   - `frontend/src/types/playlist.ts`: **Does not exist yet.** Must be created.
 
+
+#### UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Watch Later Queue Management & Runtime Tracker:**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/04-RKSkillTube - Watch Later Queue Management/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/04-RKSkillTube%20-%20Watch%20Later%20Queue%20Management/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Saved Playlists & Library Management:**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/05-RKSkillTube - Saved Playlists & Library Management/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/05-RKSkillTube%20-%20Saved%20Playlists%20&%20Library%20Management/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Watch Room Player Queue & Save Controls:**
+  - Folder: [`UI/03-RKSkillTube - Course & Video Watch Room/01-RKSkillTube - Course & Video Watch Room/`](../../UI/03-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/01-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
 ---
 
 ## 4. Functional Requirements
@@ -893,3 +907,19 @@ Before submitting a PR for this feature:
   ```powershell
   Get-FileHash -Path "Feature Based Guide\03-Playlists-&-Watch Later-Queue.md" -Algorithm MD5
   ```
+
+---
+
+## 22. UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Watch Later Queue Management & Runtime Tracker:**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/04-RKSkillTube - Watch Later Queue Management/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/04-RKSkillTube%20-%20Watch%20Later%20Queue%20Management/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Saved Playlists & Library Management:**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/05-RKSkillTube - Saved Playlists & Library Management/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/05-RKSkillTube%20-%20Saved%20Playlists%20&%20Library%20Management/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Watch Room Player Queue & Save Controls:**
+  - Folder: [`UI/03-RKSkillTube - Course & Video Watch Room/01-RKSkillTube - Course & Video Watch Room/`](../../UI/03-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/01-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`

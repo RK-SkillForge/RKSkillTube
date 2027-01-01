@@ -99,6 +99,20 @@ An inspection of the workspace reveals the physical foundation and scaffolded pl
   - `frontend/src/store/useNotificationStore.ts`: **Does not exist yet.** Must be created for reactive unread counts and drawer state.
   - `frontend/src/app/(main)/settings/notifications/page.tsx`: **Does not exist yet.** Must be created for preference controls.
 
+
+#### UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **User Profile & Notification Preferences:**
+  - Folder: [`UI/01-Authentication/User/User-Profile/`](../../UI/01-Authentication/User/User-Profile/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Studio & Channel Settings (Creator Notification Controls):**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/08-RKSkillTube - Studio & Channel Settings/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/08-RKSkillTube%20-%20Studio%20&%20Channel%20Settings/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Header Bar & Notification Bell Context (Explore Feed):**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/01-RKSkillTube - Explore & Learning Feed/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/01-RKSkillTube%20-%20Explore%20&%20Learning%20Feed/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
 ---
 
 ## 4. Functional Requirements
@@ -763,3 +777,19 @@ Before submitting a PR for this feature:
   ```powershell
   Get-FileHash -Path "Feature Based Guide\09-In-App-Notification-Center-&-Preferences.md" -Algorithm MD5
   ```
+
+---
+
+## 22. UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **User Profile & Notification Preferences:**
+  - Folder: [`UI/01-Authentication/User/User-Profile/`](../../UI/01-Authentication/User/User-Profile/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Studio & Channel Settings (Creator Notification Controls):**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/08-RKSkillTube - Studio & Channel Settings/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/08-RKSkillTube%20-%20Studio%20&%20Channel%20Settings/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Header Bar & Notification Bell Context (Explore Feed):**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/01-RKSkillTube - Explore & Learning Feed/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/01-RKSkillTube%20-%20Explore%20&%20Learning%20Feed/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`

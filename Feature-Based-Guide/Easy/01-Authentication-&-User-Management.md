@@ -100,6 +100,26 @@ A thorough physical inspection of the codebase reveals that RKSkillTube is curre
 
 *Conclusion:* Contributors are building upon an established directory structure, making adherence to clean architectural boundaries essential from day one.
 
+
+#### UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Student / Creator Login & Registration (Split-Screen):**
+  - Folder: [`UI/01-Authentication/User/Authentication_1/`](../../UI/01-Authentication/User/Authentication_1/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Quick Auth Modal (Centered Glassmorphic):**
+  - Folder: [`UI/01-Authentication/User/Authentication_2/`](../../UI/01-Authentication/User/Authentication_2/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **User Profile, Study Goals & Preferences:**
+  - Folder: [`UI/01-Authentication/User/User-Profile/`](../../UI/01-Authentication/User/User-Profile/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Super Admin Login Gateway:**
+  - Folder: [`UI/01-Authentication/Admin/Authentication_1/`](../../UI/01-Authentication/Admin/Authentication_1/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Admin User & Role Governance Directory:**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/06-RKSkillTube - User & Channel Governance Directory/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/06-RKSkillTube%20-%20User%20&%20Channel%20Governance%20Directory/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
 ---
 
 ## 4. Functional Requirements
@@ -596,3 +616,25 @@ Before submitting a PR for this feature:
 - **MD5 Checksum:** `CFDB5CDA813BCFD16BD29AE151A4676F`
 - **SHA-256 Checksum:** `E843EB9BBC6744B8BF22F37723ACE3A9CF67657491485B1868FC60F9E8573D33`
 - **Verification Command (PowerShell):** `Get-FileHash -Path "Feature Based Guide\01-Authentication-&-User-Management.md" -Algorithm MD5`
+
+---
+
+## 22. UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Student / Creator Login & Registration (Split-Screen):**
+  - Folder: [`UI/01-Authentication/User/Authentication_1/`](../../UI/01-Authentication/User/Authentication_1/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Quick Auth Modal (Centered Glassmorphic):**
+  - Folder: [`UI/01-Authentication/User/Authentication_2/`](../../UI/01-Authentication/User/Authentication_2/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **User Profile, Study Goals & Preferences:**
+  - Folder: [`UI/01-Authentication/User/User-Profile/`](../../UI/01-Authentication/User/User-Profile/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Super Admin Login Gateway:**
+  - Folder: [`UI/01-Authentication/Admin/Authentication_1/`](../../UI/01-Authentication/Admin/Authentication_1/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Admin User & Role Governance Directory:**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/06-RKSkillTube - User & Channel Governance Directory/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/06-RKSkillTube%20-%20User%20&%20Channel%20Governance%20Directory/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`

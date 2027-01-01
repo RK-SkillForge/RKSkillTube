@@ -103,6 +103,20 @@ The Course Promotion Engine operates across FastAPI, Celery, Redis, PostgreSQL, 
   - [frontend/src/app/(main)/search/page.tsx](file:///e:/Projects/Open%20Source%20Contributions/RKSkillTube/frontend/src/app/(main)/search/page.tsx): Search page; target for top-ranked sponsored search results.
   - [frontend/src/app/(creator)/studio/courses/page.tsx](file:///e:/Projects/Open%20Source%20Contributions/RKSkillTube/frontend/src/app/(creator)/studio/courses/page.tsx): Creator studio course management. Needs "Promote Course" action button.
 
+
+#### UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Explore & Learning Feed (Sponsored Course Discovery Cards):**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/01-RKSkillTube - Explore & Learning Feed/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/01-RKSkillTube%20-%20Explore%20&%20Learning%20Feed/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Trending & Explore Feed (Promoted Placement Feed):**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/03-RKSkillTube - Trending & Explore Feed/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/03-RKSkillTube%20-%20Trending%20&%20Explore%20Feed/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Creator Monetization & Payouts Operations (Budget & Revenue Context):**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/05-RKSkillTube - Creator Monetization & Payouts Operations/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/05-RKSkillTube%20-%20Creator%20Monetization%20&%20Payouts%20Operations/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
 ---
 
 ## 4. Functional Requirements
@@ -768,3 +782,19 @@ graph TD
   ```powershell
   Get-FileHash -Path "Feature Based Guide\13-Course-Promotion-Engine-&-Sponsored-Discovery.md" -Algorithm MD5
   ```
+
+---
+
+## 22. UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Explore & Learning Feed (Sponsored Course Discovery Cards):**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/01-RKSkillTube - Explore & Learning Feed/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/01-RKSkillTube%20-%20Explore%20&%20Learning%20Feed/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Trending & Explore Feed (Promoted Placement Feed):**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/03-RKSkillTube - Trending & Explore Feed/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/03-RKSkillTube%20-%20Trending%20&%20Explore%20Feed/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Creator Monetization & Payouts Operations (Budget & Revenue Context):**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/05-RKSkillTube - Creator Monetization & Payouts Operations/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/05-RKSkillTube%20-%20Creator%20Monetization%20&%20Payouts%20Operations/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`

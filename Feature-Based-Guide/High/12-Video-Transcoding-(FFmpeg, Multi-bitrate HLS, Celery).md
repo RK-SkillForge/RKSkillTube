@@ -114,6 +114,23 @@ An audit of the RKSkillTube codebase reveals the relevant components prepared fo
   - [frontend/src/hooks/useHlsPlayer.ts](file:///e:/Projects/Open%20Source%20Contributions/RKSkillTube/frontend/src/hooks/useHlsPlayer.ts): Empty placeholder for HLS lifecycle hook.
   - [frontend/src/store/usePlayerStore.ts](file:///e:/Projects/Open%20Source%20Contributions/RKSkillTube/frontend/src/store/usePlayerStore.ts): Empty placeholder for Zustand player state.
 
+
+#### UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Asynchronous Video & Course Upload Studio (Transcoding Status Dock):**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/09-RKSkillTube - Asynchronous Video & Course Upload Studio/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/09-RKSkillTube%20-%20Asynchronous%20Video%20&%20Course%20Upload%20Studio/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Studio & Channel Settings (Default Transcoding & Quality Settings):**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/08-RKSkillTube - Studio & Channel Settings/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/08-RKSkillTube%20-%20Studio%20&%20Channel%20Settings/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Course & Video Watch Room (HLS Player & Scrubber Previews):**
+  - Folder: [`UI/03-RKSkillTube - Course & Video Watch Room/01-RKSkillTube - Course & Video Watch Room/`](../../UI/03-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/01-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Infrastructure & Distributed Engine Dashboard (Celery Workers & Queues):**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/05-RKSkillTube - Infrastructure & Distributed Engine Dashboard/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/05-RKSkillTube%20-%20Infrastructure%20&%20Distributed%20Engine%20Dashboard/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
 ---
 
 ## 4. Functional Requirements
@@ -727,3 +744,22 @@ graph TD
   ```powershell
   Get-FileHash -Path "Feature Based Guide\12-Video-Transcoding-(FFmpeg, Multi-bitrate HLS, Celery).md" -Algorithm MD5
   ```
+
+---
+
+## 22. UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Asynchronous Video & Course Upload Studio (Transcoding Status Dock):**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/09-RKSkillTube - Asynchronous Video & Course Upload Studio/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/09-RKSkillTube%20-%20Asynchronous%20Video%20&%20Course%20Upload%20Studio/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Studio & Channel Settings (Default Transcoding & Quality Settings):**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/08-RKSkillTube - Studio & Channel Settings/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/08-RKSkillTube%20-%20Studio%20&%20Channel%20Settings/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Course & Video Watch Room (HLS Player & Scrubber Previews):**
+  - Folder: [`UI/03-RKSkillTube - Course & Video Watch Room/01-RKSkillTube - Course & Video Watch Room/`](../../UI/03-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/01-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Infrastructure & Distributed Engine Dashboard (Celery Workers & Queues):**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/05-RKSkillTube - Infrastructure & Distributed Engine Dashboard/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/05-RKSkillTube%20-%20Infrastructure%20&%20Distributed%20Engine%20Dashboard/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`

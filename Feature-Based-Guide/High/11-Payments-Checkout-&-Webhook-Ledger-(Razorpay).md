@@ -98,6 +98,20 @@ An inspection of the workspace reveals existing scaffolding ready for payment in
   - `frontend/src/components/payment/RazorpayCheckoutModal.tsx`: Checkout trigger component.
   - `frontend/src/types/payment.ts`: TypeScript contracts for payment requests, responses, and verification.
 
+
+#### UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Paid Course Checkout Entrypoint (Curriculum & Enrollment):**
+  - Folder: [`UI/03-RKSkillTube - Course & Video Watch Room/02-RKSkillTube - Course Curriculum & Syllabus Detail/`](../../UI/03-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/02-RKSkillTube%20-%20Course%20Curriculum%20&%20Syllabus%20Detail/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Creator Monetization & Payouts Operations:**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/05-RKSkillTube - Creator Monetization & Payouts Operations/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/05-RKSkillTube%20-%20Creator%20Monetization%20&%20Payouts%20Operations/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Super Admin Financial & Revenue Split Ledger:**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/02-RKSkillTube - Super Admin Financial & Revenue Ledger/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/02-RKSkillTube%20-%20Super%20Admin%20Financial%20&%20Revenue%20Ledger/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
 ---
 
 ## 4. Functional Requirements
@@ -775,3 +789,19 @@ Before submitting a PR for this feature:
   ```powershell
   Get-FileHash -Path "Feature Based Guide\11-Payments-Checkout-&-Webhook-Ledger-(Razorpay).md" -Algorithm MD5
   ```
+
+---
+
+## 22. UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Paid Course Checkout Entrypoint (Curriculum & Enrollment):**
+  - Folder: [`UI/03-RKSkillTube - Course & Video Watch Room/02-RKSkillTube - Course Curriculum & Syllabus Detail/`](../../UI/03-RKSkillTube%20-%20Course%20&%20Video%20Watch%20Room/02-RKSkillTube%20-%20Course%20Curriculum%20&%20Syllabus%20Detail/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Creator Monetization & Payouts Operations:**
+  - Folder: [`UI/04-RKSkillTube - Creator Studio Dashboard/05-RKSkillTube - Creator Monetization & Payouts Operations/`](../../UI/04-RKSkillTube%20-%20Creator%20Studio%20Dashboard/05-RKSkillTube%20-%20Creator%20Monetization%20&%20Payouts%20Operations/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Super Admin Financial & Revenue Split Ledger:**
+  - Folder: [`UI/05-RKSkillTube - Super Admin Operations Dashboard/02-RKSkillTube - Super Admin Financial & Revenue Ledger/`](../../UI/05-RKSkillTube%20-%20Super%20Admin%20Operations%20Dashboard/02-RKSkillTube%20-%20Super%20Admin%20Financial%20&%20Revenue%20Ledger/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`

@@ -108,6 +108,17 @@ The search architecture integrates FastAPI, Celery, Redis, PostgreSQL (with `pgv
   - [frontend/src/components/video/VideoCard.tsx](file:///e:/Projects/Open%20Source%20Contributions/RKSkillTube/frontend/src/components/video/VideoCard.tsx): Video card component.
   - [frontend/src/components/course/CourseCard.tsx](file:///e:/Projects/Open%20Source%20Contributions/RKSkillTube/frontend/src/components/course/CourseCard.tsx): Course card component.
 
+
+#### UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Explore & Learning Feed (Global Search Bar & Discovery Results):**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/01-RKSkillTube - Explore & Learning Feed/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/01-RKSkillTube%20-%20Explore%20&%20Learning%20Feed/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Trending & Explore Feed (Topic & Semantic Discovery):**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/03-RKSkillTube - Trending & Explore Feed/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/03-RKSkillTube%20-%20Trending%20&%20Explore%20Feed/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
 ---
 
 ## 4. Functional Requirements
@@ -774,3 +785,16 @@ graph TD
   ```powershell
   Get-FileHash -Path "Feature Based Guide\High\17-Semantic-AI-Search-&-Vector-Fallback-(pgvector).md" -Algorithm MD5
   ```
+
+---
+
+## 22. UI Reference (Prototype Screens & Files)
+
+Each UI prototype folder below contains `code.html` (Tailwind HTML markup), `DESIGN.md` (design tokens & layout notes), and `screen.png` (visual reference):
+
+- **Explore & Learning Feed (Global Search Bar & Discovery Results):**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/01-RKSkillTube - Explore & Learning Feed/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/01-RKSkillTube%20-%20Explore%20&%20Learning%20Feed/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
+- **Trending & Explore Feed (Topic & Semantic Discovery):**
+  - Folder: [`UI/02-RKSkillTube - Explore & Learning Feed and all/03-RKSkillTube - Trending & Explore Feed/`](../../UI/02-RKSkillTube%20-%20Explore%20&%20Learning%20Feed%20and%20all/03-RKSkillTube%20-%20Trending%20&%20Explore%20Feed/)
+  - Files: `code.html`, `DESIGN.md`, `screen.png`
