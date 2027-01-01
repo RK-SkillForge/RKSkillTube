@@ -1,7 +1,11 @@
 "use client";
 
 import { useEffect } from "react";
+<<<<<<< HEAD
 import { authStore, useAuthStore } from "@/store/useAuthStore";
+=======
+import { useAuthStore } from "@/store/useAuthStore";
+>>>>>>> upstream/main
 import type { UserRole } from "@/types/auth";
 
 export function useAuth() {
@@ -9,9 +13,15 @@ export function useAuth() {
 
   useEffect(() => {
     if (!store.initialized) {
+<<<<<<< HEAD
       void authStore.initialize();
     }
   }, [store.initialized]);
+=======
+      void store.initialize();
+    }
+  }, [store.initialized, store]);
+>>>>>>> upstream/main
 
   const hasRole = (...roles: UserRole[]): boolean => {
     if (!store.user) return false;

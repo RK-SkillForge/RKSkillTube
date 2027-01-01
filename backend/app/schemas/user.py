@@ -162,6 +162,7 @@ class PaginatedUsersResponse(BaseModel):
     page: int
     limit: int
 
+<<<<<<< HEAD
 
 class AdminStatsResponse(BaseModel):
     """Response schema for GET /api/v1/admin/stats."""
@@ -173,3 +174,5 @@ class AdminStatsResponse(BaseModel):
     users_by_role: dict[str, int]
     recent_users: list[UserResponse]
 
+=======
+>>>>>>> upstream/main

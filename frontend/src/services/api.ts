@@ -1,11 +1,20 @@
+<<<<<<< HEAD
 import { API_BASE_URL } from "@/lib/constants";
 import type {
   AdminStatsResponse,
+=======
+import { API_BASE_URL, STORAGE_KEYS } from "@/lib/constants";
+import type {
+>>>>>>> upstream/main
   LoginPayload,
   PaginatedUsersResponse,
   PasswordChangePayload,
   ProfileUpdatePayload,
   RegisterPayload,
+<<<<<<< HEAD
+=======
+  TokenPair,
+>>>>>>> upstream/main
   User,
   UserRole,
 } from "@/types/auth";
@@ -26,19 +35,62 @@ export class ApiError extends Error {
   }
 }
 
+<<<<<<< HEAD
 let refreshPromise: Promise<boolean> | null = null;
 
 async function silentRefreshSession(): Promise<boolean> {
+=======
+let refreshPromise: Promise<string | null> | null = null;
+
+function getStoredToken(key: string): string | null {
+  if (typeof window === "undefined") return null;
+  return window.localStorage.getItem(key);
+}
+
+function setStoredTokens(tokens: TokenPair): void {
+  if (typeof window === "undefined") return;
+  window.localStorage.setItem(STORAGE_KEYS.ACCESS_TOKEN, tokens.access_token);
+  window.localStorage.setItem(STORAGE_KEYS.REFRESH_TOKEN, tokens.refresh_token);
+}
+
+export function clearStoredTokens(): void {
+  if (typeof window === "undefined") return;
+  window.localStorage.removeItem(STORAGE_KEYS.ACCESS_TOKEN);
+  window.localStorage.removeItem(STORAGE_KEYS.REFRESH_TOKEN);
+  window.localStorage.removeItem(STORAGE_KEYS.USER_CACHE);
+}
+
+async function silentRefreshAccessToken(): Promise<string | null> {
+  const refreshToken = getStoredToken(STORAGE_KEYS.REFRESH_TOKEN);
+  if (!refreshToken) return null;
+
+>>>>>>> upstream/main
   if (!refreshPromise) {
     refreshPromise = (async () => {
       try {
         const res = await fetch(`${API_BASE_URL}/auth/refresh`, {
           method: "POST",
+<<<<<<< HEAD
           credentials: "include",
         });
         return res.ok;
       } catch {
         return false;
+=======
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ refresh_token: refreshToken }),
+        });
+        if (!res.ok) {
+          clearStoredTokens();
+          return null;
+        }
+        const tokens = (await res.json()) as TokenPair;
+        setStoredTokens(tokens);
+        return tokens.access_token;
+      } catch {
+        clearStoredTokens();
+        return null;
+>>>>>>> upstream/main
       } finally {
         refreshPromise = null;
       }
@@ -52,15 +104,26 @@ export async function apiFetch<T>(
   options: RequestInit = {},
   retryOn401 = true
 ): Promise<T> {
+<<<<<<< HEAD
+=======
+  const accessToken = getStoredToken(STORAGE_KEYS.ACCESS_TOKEN);
+>>>>>>> upstream/main
   const headers = new Headers(options.headers);
 
   if (!headers.has("Content-Type") && options.body) {
     headers.set("Content-Type", "application/json");
   }
+<<<<<<< HEAD
+=======
+  if (accessToken && !headers.has("Authorization")) {
+    headers.set("Authorization", `Bearer ${accessToken}`);
+  }
+>>>>>>> upstream/main
 
   const response = await fetch(`${API_BASE_URL}${path}`, {
     ...options,
     headers,
+<<<<<<< HEAD
     credentials: "include",
   });
 
@@ -71,6 +134,17 @@ export async function apiFetch<T>(
         ...options,
         headers,
         credentials: "include",
+=======
+  });
+
+  if (response.status === 401 && retryOn401 && !path.startsWith("/auth/")) {
+    const newAccessToken = await silentRefreshAccessToken();
+    if (newAccessToken) {
+      headers.set("Authorization", `Bearer ${newAccessToken}`);
+      const retryResponse = await fetch(`${API_BASE_URL}${path}`, {
+        ...options,
+        headers,
+>>>>>>> upstream/main
       });
       if (!retryResponse.ok) {
         const errBody = await retryResponse.json().catch(() => ({}));
@@ -101,6 +175,7 @@ export const authApi = {
       body: JSON.stringify(payload),
     }),
 
+<<<<<<< HEAD
   login: async (payload: LoginPayload): Promise<void> => {
     await apiFetch("/auth/login", {
       method: "POST",
@@ -121,6 +196,40 @@ export const authApi = {
     await apiFetch("/auth/logout", {
       method: "POST",
     });
+=======
+  login: async (payload: LoginPayload): Promise<TokenPair> => {
+    const tokens = await apiFetch<TokenPair>("/auth/login", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    });
+    setStoredTokens(tokens);
+    return tokens;
+  },
+
+  googleLogin: async (idToken: string): Promise<TokenPair> => {
+    const tokens = await apiFetch<TokenPair>("/auth/google", {
+      method: "POST",
+      body: JSON.stringify({ id_token: idToken }),
+    });
+    setStoredTokens(tokens);
+    return tokens;
+  },
+
+  refresh: silentRefreshAccessToken,
+
+  logout: async (): Promise<void> => {
+    const refreshToken = getStoredToken(STORAGE_KEYS.REFRESH_TOKEN);
+    try {
+      if (refreshToken) {
+        await apiFetch("/auth/logout", {
+          method: "POST",
+          body: JSON.stringify({ refresh_token: refreshToken }),
+        });
+      }
+    } finally {
+      clearStoredTokens();
+    }
+>>>>>>> upstream/main
   },
 
   me: () => apiFetch<User>("/users/me"),
@@ -139,8 +248,11 @@ export const authApi = {
 };
 
 export const adminApi = {
+<<<<<<< HEAD
   getStats: () => apiFetch<AdminStatsResponse>("/admin/stats"),
 
+=======
+>>>>>>> upstream/main
   listUsers: (params: {
     page?: number;
     limit?: number;

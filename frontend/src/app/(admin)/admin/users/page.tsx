@@ -1,7 +1,10 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+<<<<<<< HEAD
 import { AdminSubNav } from "@/components/admin/AdminSubNav";
+=======
+>>>>>>> upstream/main
 import { AppShell } from "@/components/layout/AppShell";
 import { useAuth } from "@/hooks/useAuth";
 import { adminApi } from "@/services/api";
@@ -69,8 +72,11 @@ export default function AdminUsersPage() {
           </div>
         </div>
 
+<<<<<<< HEAD
         <AdminSubNav />
 
+=======
+>>>>>>> upstream/main
         {!isAdmin && initialized ? (
           <div className="rounded-2xl border border-rose-500/30 bg-rose-500/10 p-6 text-sm text-rose-200">
             403 Forbidden — Only users with the `ADMIN` role can manage platform accounts.

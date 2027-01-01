@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 "use client";
 
 import Link from "next/link";
@@ -217,5 +218,13 @@ function ChannelPageContent() {
         </section>
       )}
     </div>
+=======
+export default function Page() {
+  return (
+    <main className="flex flex-1 flex-col items-center justify-center px-6 py-16">
+      <h1 className="text-2xl font-semibold">(main)/channel/[handle]</h1>
+      <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">Coming soon.</p>
+    </main>
+>>>>>>> upstream/main
   );
 }
